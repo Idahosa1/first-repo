@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "better-cursors": {
+      "commit": "0546557b8a83f896e5ebb9772ccdca154e94b548",
+      "computedHash": "8507d5a3caf3120a2c46147bafe74b261e125bf8c51e116d859052fc1c1ae67e",
+      "skillPath": "SKILL.md",
+      "source": "paul-elite/better-cursors",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
